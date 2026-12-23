@@ -380,18 +380,7 @@ This project provided practical experience in:
 
 ---
 
-## 👨‍💻 Author
 
-**Ali Jamil**
-
-AI Engineer | Generative AI | Machine Learning
-
-BS Computer Science  
-Lahore Garrison University
-
-GitHub: AliJamil2002
-
----
 
 ## ⚠️ Disclaimer
 
