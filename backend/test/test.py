@@ -1,19 +1,28 @@
-from pipeline.retrieve import get_retriever
+from pipeline.rag import get_rag_pipeline
 
 
-def test_get_retriever():
-    retriever = get_retriever()
+def main():
+    print("Initializing SilentChill RAG pipeline...")
 
-    query = input("Enter your query: ")
+    rag_chain = get_rag_pipeline()
 
-    results = retriever.invoke(query)
+    print("RAG pipeline initialized successfully!")
 
-    for i, doc in enumerate(results, start=1):
-        print(f"\nDocument {i}:")
-        print(doc.page_content)
+    question = input(
+        "\nEnter your question about pharmaceutical cold-chain logistics: "
+    ).strip()
 
-    return results
+    if not question:
+        print("Please enter a question.")
+        return
+
+    print("\nGenerating answer...")
+
+    answer = rag_chain.invoke(question)
+
+    print("\n--- SilentChill RAG Answer ---")
+    print(answer)
 
 
 if __name__ == "__main__":
-    test_get_retriever()
+    main()

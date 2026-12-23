@@ -1,34 +1,49 @@
-# LangChain ecosystem
+
+
 langchain
 langchain-classic
 langchain-community
-langchain-core
-langchain-text-splitters>=0.2.0
+langchain-text-splitters
 langchain-huggingface
 langchain-qdrant
 langchain-groq
+langchain-tavily
 langgraph
+pydantic[email]
 
-# Embeddings and retrieval
+
 sentence-transformers
 rank-bm25
 qdrant-client
 
-# Data science and machine learning
-scikit-learn
+
+email-validator
+scikit-learn==1.5.1
 pandas
 numpy
 joblib
+xgboost
 
-# Backend and validation
+
+
 fastapi
 uvicorn[standard]
 pydantic
-pydantic-settings>=2.0.0
+pydantic-settings
 sqlalchemy
+alembic
+psycopg[binary]
 
-# Environment variables and web search
+
+
 python-dotenv
 tavily-python
 
+
+
 pypdf
+
+
+
+pyjwt[crypto]
+pwdlib[argon2]

@@ -6,7 +6,7 @@ def get_llm() -> ChatGroq:
 
     llm = ChatGroq(
         model=settings.llm_model,
-        api_key=settings.groq_api_key.get_secret_value(),
+        api_key=settings.groq_api_key,
         temperature=0,
     )
 
